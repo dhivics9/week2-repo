@@ -1,0 +1,1 @@
+Name: Dhivi Cagardimika Sumardiyono, Fresh Graduate from Telkom University
